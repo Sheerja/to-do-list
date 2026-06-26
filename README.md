@@ -30,15 +30,14 @@ todo-list-app/
 
 ## 🎯 What I Learned
 
-While building this project, I practiced:
-
 * DOM Manipulation
 * Event Handling
 * Arrays in JavaScript
-* Dynamic Rendering
+* Dynamic UI Rendering
 * Responsive Web Design
-* Form Validation
-* Conditional Logic
+* Input Validation
+* CRUD Operations (Create, Read, Update, Delete)
+
 
 ## 🔮 Future Improvements
 
